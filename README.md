@@ -18,6 +18,22 @@ Provide resume text or upload a text-based PDF, paste a job description, and rec
 
 The score is a prototype comparison scale, not a probability. It combines 55% expected score from the ML class distribution and 45% explicit requirement coverage. An explicit shortfall against a mandatory requirement caps the score at 69. A score of 70+ is Suitable, 40–69 is Partially Suitable, and below 40 is Unsuitable. These cutoffs are initial product choices, not validated hiring thresholds.
 
+## Redacted app output examples
+
+These screenshots show illustrative outputs from example resume/job inputs. Personal resume text, the uploaded file name, education affiliation, and experience/qualification details have been cropped or redacted. The displayed scores are individual examples, not held-out test metrics or evidence of hiring performance.
+
+### Prediction summary
+
+![Redacted prediction summary](screenshots/prediction-summary.png)
+
+### Skill evidence
+
+![Redacted skill evidence](screenshots/skill-evidence.png)
+
+### Alternate prediction
+
+![Redacted alternate prediction](screenshots/alternate-prediction.png)
+
 ## Quick start
 
 Python 3.10 or later is recommended.
