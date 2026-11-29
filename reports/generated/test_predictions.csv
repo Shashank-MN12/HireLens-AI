@@ -1,0 +1,145 @@
+pair_id,occupation_group,job_title,label_id,label,skill_coverage,mandatory_coverage,predicted_id,predicted_label,is_error
+database_administrator_0_000,database_administrator,Database Administrator,0,Unsuitable,0.2857142857142857,0.2,1,Partially Suitable,True
+database_administrator_0_001,database_administrator,Database Administrator,0,Unsuitable,0.2,0.3333333333333333,0,Unsuitable,False
+database_administrator_0_002,database_administrator,Database Administrator,0,Unsuitable,0.0,0.0,0,Unsuitable,False
+database_administrator_0_003,database_administrator,Database Administrator,0,Unsuitable,0.0,0.0,0,Unsuitable,False
+database_administrator_0_004,database_administrator,Database Administrator,0,Unsuitable,0.2,0.3333333333333333,0,Unsuitable,False
+database_administrator_0_005,database_administrator,Database Administrator,0,Unsuitable,0.0,0.0,0,Unsuitable,False
+database_administrator_0_006,database_administrator,Database Administrator,0,Unsuitable,0.4,0.3333333333333333,1,Partially Suitable,True
+database_administrator_0_007,database_administrator,Database Administrator,0,Unsuitable,0.0,0.0,0,Unsuitable,False
+database_administrator_0_008,database_administrator,Database Administrator,0,Unsuitable,0.0,0.0,0,Unsuitable,False
+database_administrator_0_009,database_administrator,Database Administrator,0,Unsuitable,0.1428571428571428,0.2,0,Unsuitable,False
+database_administrator_0_010,database_administrator,Database Administrator,0,Unsuitable,0.4,0.3333333333333333,1,Partially Suitable,True
+database_administrator_0_011,database_administrator,Database Administrator,0,Unsuitable,0.0,0.0,0,Unsuitable,False
+database_administrator_1_000,database_administrator,Database Administrator,1,Partially Suitable,0.5,0.5,1,Partially Suitable,False
+database_administrator_1_001,database_administrator,Database Administrator,1,Partially Suitable,0.4,0.3333333333333333,1,Partially Suitable,False
+database_administrator_1_002,database_administrator,Database Administrator,1,Partially Suitable,0.1666666666666666,0.25,0,Unsuitable,True
+database_administrator_1_003,database_administrator,Database Administrator,1,Partially Suitable,0.4,0.3333333333333333,1,Partially Suitable,False
+database_administrator_1_004,database_administrator,Database Administrator,1,Partially Suitable,0.4285714285714285,0.4,1,Partially Suitable,False
+database_administrator_1_005,database_administrator,Database Administrator,1,Partially Suitable,0.4,0.3333333333333333,1,Partially Suitable,False
+database_administrator_1_006,database_administrator,Database Administrator,1,Partially Suitable,0.1428571428571428,0.2,0,Unsuitable,True
+database_administrator_1_007,database_administrator,Database Administrator,1,Partially Suitable,0.3333333333333333,0.5,1,Partially Suitable,False
+database_administrator_1_008,database_administrator,Database Administrator,1,Partially Suitable,0.5,0.5,1,Partially Suitable,False
+database_administrator_1_009,database_administrator,Database Administrator,1,Partially Suitable,0.4,0.3333333333333333,1,Partially Suitable,False
+database_administrator_1_010,database_administrator,Database Administrator,1,Partially Suitable,0.4,0.3333333333333333,1,Partially Suitable,False
+database_administrator_1_011,database_administrator,Database Administrator,1,Partially Suitable,0.1428571428571428,0.2,0,Unsuitable,True
+database_administrator_2_000,database_administrator,Database Administrator,2,Suitable,0.8571428571428571,1.0,2,Suitable,False
+database_administrator_2_001,database_administrator,Database Administrator,2,Suitable,0.8571428571428571,0.8,2,Suitable,False
+database_administrator_2_002,database_administrator,Database Administrator,2,Suitable,1.0,1.0,2,Suitable,False
+database_administrator_2_003,database_administrator,Database Administrator,2,Suitable,1.0,1.0,2,Suitable,False
+database_administrator_2_004,database_administrator,Database Administrator,2,Suitable,1.0,1.0,2,Suitable,False
+database_administrator_2_005,database_administrator,Database Administrator,2,Suitable,1.0,1.0,2,Suitable,False
+database_administrator_2_006,database_administrator,Database Administrator,2,Suitable,0.7142857142857143,1.0,2,Suitable,False
+database_administrator_2_007,database_administrator,Database Administrator,2,Suitable,0.8333333333333334,1.0,2,Suitable,False
+database_administrator_2_008,database_administrator,Database Administrator,2,Suitable,1.0,1.0,2,Suitable,False
+database_administrator_2_009,database_administrator,Database Administrator,2,Suitable,0.8,1.0,2,Suitable,False
+database_administrator_2_010,database_administrator,Database Administrator,2,Suitable,0.8,1.0,2,Suitable,False
+database_administrator_2_011,database_administrator,Database Administrator,2,Suitable,0.8571428571428571,0.8,2,Suitable,False
+machine_learning_engineer_0_000,machine_learning_engineer,Machine Learning Engineer,0,Unsuitable,0.0,0.0,0,Unsuitable,False
+machine_learning_engineer_0_001,machine_learning_engineer,Machine Learning Engineer,0,Unsuitable,0.1666666666666666,0.0,1,Partially Suitable,True
+machine_learning_engineer_0_002,machine_learning_engineer,Machine Learning Engineer,0,Unsuitable,0.1666666666666666,0.25,1,Partially Suitable,True
+machine_learning_engineer_0_003,machine_learning_engineer,Machine Learning Engineer,0,Unsuitable,0.1666666666666666,0.25,1,Partially Suitable,True
+machine_learning_engineer_0_004,machine_learning_engineer,Machine Learning Engineer,0,Unsuitable,0.3333333333333333,0.25,1,Partially Suitable,True
+machine_learning_engineer_0_005,machine_learning_engineer,Machine Learning Engineer,0,Unsuitable,0.0,0.0,0,Unsuitable,False
+machine_learning_engineer_0_006,machine_learning_engineer,Machine Learning Engineer,0,Unsuitable,0.0,0.0,0,Unsuitable,False
+machine_learning_engineer_0_007,machine_learning_engineer,Machine Learning Engineer,0,Unsuitable,0.0,0.0,0,Unsuitable,False
+machine_learning_engineer_0_008,machine_learning_engineer,Machine Learning Engineer,0,Unsuitable,0.3333333333333333,0.25,1,Partially Suitable,True
+machine_learning_engineer_0_009,machine_learning_engineer,Machine Learning Engineer,0,Unsuitable,0.1428571428571428,0.2,0,Unsuitable,False
+machine_learning_engineer_0_010,machine_learning_engineer,Machine Learning Engineer,0,Unsuitable,0.1666666666666666,0.25,1,Partially Suitable,True
+machine_learning_engineer_0_011,machine_learning_engineer,Machine Learning Engineer,0,Unsuitable,0.2,0.3333333333333333,2,Suitable,True
+machine_learning_engineer_1_000,machine_learning_engineer,Machine Learning Engineer,1,Partially Suitable,0.3333333333333333,0.5,2,Suitable,True
+machine_learning_engineer_1_001,machine_learning_engineer,Machine Learning Engineer,1,Partially Suitable,0.3333333333333333,0.25,1,Partially Suitable,False
+machine_learning_engineer_1_002,machine_learning_engineer,Machine Learning Engineer,1,Partially Suitable,0.4285714285714285,0.4,1,Partially Suitable,False
+machine_learning_engineer_1_003,machine_learning_engineer,Machine Learning Engineer,1,Partially Suitable,0.4,0.3333333333333333,2,Suitable,True
+machine_learning_engineer_1_004,machine_learning_engineer,Machine Learning Engineer,1,Partially Suitable,0.3333333333333333,0.5,1,Partially Suitable,False
+machine_learning_engineer_1_005,machine_learning_engineer,Machine Learning Engineer,1,Partially Suitable,0.3333333333333333,0.25,1,Partially Suitable,False
+machine_learning_engineer_1_006,machine_learning_engineer,Machine Learning Engineer,1,Partially Suitable,0.4,0.3333333333333333,1,Partially Suitable,False
+machine_learning_engineer_1_007,machine_learning_engineer,Machine Learning Engineer,1,Partially Suitable,0.2857142857142857,0.2,1,Partially Suitable,False
+machine_learning_engineer_1_008,machine_learning_engineer,Machine Learning Engineer,1,Partially Suitable,0.1666666666666666,0.25,1,Partially Suitable,False
+machine_learning_engineer_1_009,machine_learning_engineer,Machine Learning Engineer,1,Partially Suitable,0.4,0.3333333333333333,1,Partially Suitable,False
+machine_learning_engineer_1_010,machine_learning_engineer,Machine Learning Engineer,1,Partially Suitable,0.4285714285714285,0.4,1,Partially Suitable,False
+machine_learning_engineer_1_011,machine_learning_engineer,Machine Learning Engineer,1,Partially Suitable,0.2857142857142857,0.2,1,Partially Suitable,False
+machine_learning_engineer_2_000,machine_learning_engineer,Machine Learning Engineer,2,Suitable,1.0,1.0,2,Suitable,False
+machine_learning_engineer_2_001,machine_learning_engineer,Machine Learning Engineer,2,Suitable,1.0,1.0,2,Suitable,False
+machine_learning_engineer_2_002,machine_learning_engineer,Machine Learning Engineer,2,Suitable,0.8,1.0,2,Suitable,False
+machine_learning_engineer_2_003,machine_learning_engineer,Machine Learning Engineer,2,Suitable,0.8,1.0,2,Suitable,False
+machine_learning_engineer_2_004,machine_learning_engineer,Machine Learning Engineer,2,Suitable,0.8333333333333334,1.0,2,Suitable,False
+machine_learning_engineer_2_005,machine_learning_engineer,Machine Learning Engineer,2,Suitable,1.0,1.0,2,Suitable,False
+machine_learning_engineer_2_006,machine_learning_engineer,Machine Learning Engineer,2,Suitable,0.6666666666666666,0.75,2,Suitable,False
+machine_learning_engineer_2_007,machine_learning_engineer,Machine Learning Engineer,2,Suitable,0.8,1.0,2,Suitable,False
+machine_learning_engineer_2_008,machine_learning_engineer,Machine Learning Engineer,2,Suitable,0.8333333333333334,1.0,2,Suitable,False
+machine_learning_engineer_2_009,machine_learning_engineer,Machine Learning Engineer,2,Suitable,0.7142857142857143,0.8,2,Suitable,False
+machine_learning_engineer_2_010,machine_learning_engineer,Machine Learning Engineer,2,Suitable,1.0,1.0,2,Suitable,False
+machine_learning_engineer_2_011,machine_learning_engineer,Machine Learning Engineer,2,Suitable,1.0,1.0,2,Suitable,False
+product_manager_0_000,product_manager,Product Manager,0,Unsuitable,0.0,0.0,0,Unsuitable,False
+product_manager_0_001,product_manager,Product Manager,0,Unsuitable,0.1428571428571428,0.2,0,Unsuitable,False
+product_manager_0_002,product_manager,Product Manager,0,Unsuitable,0.1666666666666666,0.25,0,Unsuitable,False
+product_manager_0_003,product_manager,Product Manager,0,Unsuitable,0.1666666666666666,0.25,0,Unsuitable,False
+product_manager_0_004,product_manager,Product Manager,0,Unsuitable,0.3333333333333333,0.25,1,Partially Suitable,True
+product_manager_0_005,product_manager,Product Manager,0,Unsuitable,0.0,0.0,0,Unsuitable,False
+product_manager_0_006,product_manager,Product Manager,0,Unsuitable,0.0,0.0,0,Unsuitable,False
+product_manager_0_007,product_manager,Product Manager,0,Unsuitable,0.1666666666666666,0.25,0,Unsuitable,False
+product_manager_0_008,product_manager,Product Manager,0,Unsuitable,0.0,0.0,0,Unsuitable,False
+product_manager_0_009,product_manager,Product Manager,0,Unsuitable,0.1666666666666666,0.25,0,Unsuitable,False
+product_manager_0_010,product_manager,Product Manager,0,Unsuitable,0.0,0.0,0,Unsuitable,False
+product_manager_0_011,product_manager,Product Manager,0,Unsuitable,0.2,0.3333333333333333,0,Unsuitable,False
+product_manager_1_000,product_manager,Product Manager,1,Partially Suitable,0.2,0.3333333333333333,0,Unsuitable,True
+product_manager_1_001,product_manager,Product Manager,1,Partially Suitable,0.3333333333333333,0.25,1,Partially Suitable,False
+product_manager_1_002,product_manager,Product Manager,1,Partially Suitable,0.5,0.5,1,Partially Suitable,False
+product_manager_1_003,product_manager,Product Manager,1,Partially Suitable,0.4,0.3333333333333333,1,Partially Suitable,False
+product_manager_1_004,product_manager,Product Manager,1,Partially Suitable,0.1428571428571428,0.2,0,Unsuitable,True
+product_manager_1_005,product_manager,Product Manager,1,Partially Suitable,0.1666666666666666,0.25,0,Unsuitable,True
+product_manager_1_006,product_manager,Product Manager,1,Partially Suitable,0.4,0.3333333333333333,1,Partially Suitable,False
+product_manager_1_007,product_manager,Product Manager,1,Partially Suitable,0.2,0.3333333333333333,0,Unsuitable,True
+product_manager_1_008,product_manager,Product Manager,1,Partially Suitable,0.3333333333333333,0.25,1,Partially Suitable,False
+product_manager_1_009,product_manager,Product Manager,1,Partially Suitable,0.1666666666666666,0.25,0,Unsuitable,True
+product_manager_1_010,product_manager,Product Manager,1,Partially Suitable,0.4285714285714285,0.4,1,Partially Suitable,False
+product_manager_1_011,product_manager,Product Manager,1,Partially Suitable,0.5,0.5,1,Partially Suitable,False
+product_manager_2_000,product_manager,Product Manager,2,Suitable,1.0,1.0,2,Suitable,False
+product_manager_2_001,product_manager,Product Manager,2,Suitable,0.8,1.0,2,Suitable,False
+product_manager_2_002,product_manager,Product Manager,2,Suitable,0.8,0.6666666666666666,2,Suitable,False
+product_manager_2_003,product_manager,Product Manager,2,Suitable,1.0,1.0,2,Suitable,False
+product_manager_2_004,product_manager,Product Manager,2,Suitable,1.0,1.0,2,Suitable,False
+product_manager_2_005,product_manager,Product Manager,2,Suitable,0.8,1.0,2,Suitable,False
+product_manager_2_006,product_manager,Product Manager,2,Suitable,0.8,1.0,2,Suitable,False
+product_manager_2_007,product_manager,Product Manager,2,Suitable,1.0,1.0,2,Suitable,False
+product_manager_2_008,product_manager,Product Manager,2,Suitable,0.8,1.0,2,Suitable,False
+product_manager_2_009,product_manager,Product Manager,2,Suitable,1.0,1.0,2,Suitable,False
+product_manager_2_010,product_manager,Product Manager,2,Suitable,1.0,1.0,2,Suitable,False
+product_manager_2_011,product_manager,Product Manager,2,Suitable,0.8,1.0,2,Suitable,False
+ux_designer_0_000,ux_designer,UX Designer,0,Unsuitable,0.0,0.0,0,Unsuitable,False
+ux_designer_0_001,ux_designer,UX Designer,0,Unsuitable,0.1428571428571428,0.2,0,Unsuitable,False
+ux_designer_0_002,ux_designer,UX Designer,0,Unsuitable,0.1666666666666666,0.0,0,Unsuitable,False
+ux_designer_0_003,ux_designer,UX Designer,0,Unsuitable,0.2857142857142857,0.2,0,Unsuitable,False
+ux_designer_0_004,ux_designer,UX Designer,0,Unsuitable,0.0,0.0,0,Unsuitable,False
+ux_designer_0_005,ux_designer,UX Designer,0,Unsuitable,0.0,0.0,0,Unsuitable,False
+ux_designer_0_006,ux_designer,UX Designer,0,Unsuitable,0.0,0.0,0,Unsuitable,False
+ux_designer_0_007,ux_designer,UX Designer,0,Unsuitable,0.3333333333333333,0.25,1,Partially Suitable,True
+ux_designer_0_008,ux_designer,UX Designer,0,Unsuitable,0.1428571428571428,0.2,0,Unsuitable,False
+ux_designer_0_009,ux_designer,UX Designer,0,Unsuitable,0.0,0.0,0,Unsuitable,False
+ux_designer_0_010,ux_designer,UX Designer,0,Unsuitable,0.0,0.0,0,Unsuitable,False
+ux_designer_0_011,ux_designer,UX Designer,0,Unsuitable,0.2,0.0,0,Unsuitable,False
+ux_designer_1_000,ux_designer,UX Designer,1,Partially Suitable,0.4285714285714285,0.4,1,Partially Suitable,False
+ux_designer_1_001,ux_designer,UX Designer,1,Partially Suitable,0.4285714285714285,0.4,1,Partially Suitable,False
+ux_designer_1_002,ux_designer,UX Designer,1,Partially Suitable,0.2857142857142857,0.2,1,Partially Suitable,False
+ux_designer_1_003,ux_designer,UX Designer,1,Partially Suitable,0.2,0.3333333333333333,0,Unsuitable,True
+ux_designer_1_004,ux_designer,UX Designer,1,Partially Suitable,0.1428571428571428,0.2,0,Unsuitable,True
+ux_designer_1_005,ux_designer,UX Designer,1,Partially Suitable,0.4,0.3333333333333333,1,Partially Suitable,False
+ux_designer_1_006,ux_designer,UX Designer,1,Partially Suitable,0.4285714285714285,0.4,1,Partially Suitable,False
+ux_designer_1_007,ux_designer,UX Designer,1,Partially Suitable,0.2857142857142857,0.2,0,Unsuitable,True
+ux_designer_1_008,ux_designer,UX Designer,1,Partially Suitable,0.4285714285714285,0.4,1,Partially Suitable,False
+ux_designer_1_009,ux_designer,UX Designer,1,Partially Suitable,0.5,0.5,1,Partially Suitable,False
+ux_designer_1_010,ux_designer,UX Designer,1,Partially Suitable,0.2,0.3333333333333333,0,Unsuitable,True
+ux_designer_1_011,ux_designer,UX Designer,1,Partially Suitable,0.2857142857142857,0.2,0,Unsuitable,True
+ux_designer_2_000,ux_designer,UX Designer,2,Suitable,0.8571428571428571,1.0,2,Suitable,False
+ux_designer_2_001,ux_designer,UX Designer,2,Suitable,1.0,1.0,2,Suitable,False
+ux_designer_2_002,ux_designer,UX Designer,2,Suitable,0.8571428571428571,0.8,2,Suitable,False
+ux_designer_2_003,ux_designer,UX Designer,2,Suitable,0.6666666666666666,1.0,2,Suitable,False
+ux_designer_2_004,ux_designer,UX Designer,2,Suitable,1.0,1.0,2,Suitable,False
+ux_designer_2_005,ux_designer,UX Designer,2,Suitable,1.0,1.0,2,Suitable,False
+ux_designer_2_006,ux_designer,UX Designer,2,Suitable,0.7142857142857143,1.0,2,Suitable,False
+ux_designer_2_007,ux_designer,UX Designer,2,Suitable,1.0,1.0,2,Suitable,False
+ux_designer_2_008,ux_designer,UX Designer,2,Suitable,1.0,1.0,2,Suitable,False
+ux_designer_2_009,ux_designer,UX Designer,2,Suitable,1.0,1.0,2,Suitable,False
+ux_designer_2_010,ux_designer,UX Designer,2,Suitable,0.6,1.0,2,Suitable,False
+ux_designer_2_011,ux_designer,UX Designer,2,Suitable,1.0,1.0,2,Suitable,False

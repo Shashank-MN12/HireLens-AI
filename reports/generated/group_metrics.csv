@@ -1,0 +1,5 @@
+occupation_group,job_title,n,accuracy,macro_f1
+database_administrator,Database Administrator,36,0.8333333333333334,0.8333333333333334
+machine_learning_engineer,Machine Learning Engineer,36,0.75,0.7304699657640835
+product_manager,Product Manager,36,0.8333333333333334,0.8285714285714286
+ux_designer,UX Designer,36,0.8333333333333334,0.8285714285714286

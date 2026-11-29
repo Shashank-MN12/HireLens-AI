@@ -1,0 +1,66 @@
+{
+  "seed": 2026,
+  "rows": 576,
+  "role_groups": 16,
+  "class_counts": {
+    "Unsuitable": 192,
+    "Partially Suitable": 192,
+    "Suitable": 192
+  },
+  "coverage_median_by_class": {
+    "Unsuitable": 0.14285714285714285,
+    "Partially Suitable": 0.3333333333333333,
+    "Suitable": 1.0
+  },
+  "mandatory_coverage_median_by_class": {
+    "Unsuitable": 0.2,
+    "Partially Suitable": 0.3333333333333333,
+    "Suitable": 1.0
+  },
+  "preferred_coverage_median_by_class": {
+    "Unsuitable": 0.0,
+    "Partially Suitable": 0.5,
+    "Suitable": 1.0
+  },
+  "spearman_correlation": {
+    "label_id": {
+      "label_id": 1.0,
+      "skill_coverage": 0.8920087608195887,
+      "mandatory_coverage": 0.8851275846997086,
+      "resume_word_count": 0.8133628229337858,
+      "job_word_count": 0.003809442819279444
+    },
+    "skill_coverage": {
+      "label_id": 0.8920087608195887,
+      "skill_coverage": 1.0,
+      "mandatory_coverage": 0.9380841822546888,
+      "resume_word_count": 0.892457636794397,
+      "job_word_count": -0.03314464389095913
+    },
+    "mandatory_coverage": {
+      "label_id": 0.8851275846997086,
+      "skill_coverage": 0.9380841822546888,
+      "mandatory_coverage": 1.0,
+      "resume_word_count": 0.8426716997740245,
+      "job_word_count": -0.0573614918851627
+    },
+    "resume_word_count": {
+      "label_id": 0.8133628229337858,
+      "skill_coverage": 0.892457636794397,
+      "mandatory_coverage": 0.8426716997740245,
+      "resume_word_count": 1.0,
+      "job_word_count": 0.12051809840849809
+    },
+    "job_word_count": {
+      "label_id": 0.003809442819279444,
+      "skill_coverage": -0.03314464389095913,
+      "mandatory_coverage": -0.0573614918851627,
+      "resume_word_count": 0.12051809840849809,
+      "job_word_count": 1.0
+    }
+  },
+  "duplicate_resume_job_text_pairs": 0,
+  "resume_word_count_median": 45.0,
+  "job_word_count_median": 31.0,
+  "synthetic_labels": true
+}

@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.vscode/
+.streamlit/secrets.toml
+.hirelens_packages/
+
+# Source downloads may be large. The generated synthetic benchmark, reports,
+# and fitted model are small and are kept so an assignment submission includes
+# the measured evidence and can be opened without first rerunning training.
+data/raw/*

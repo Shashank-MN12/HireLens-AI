@@ -1,0 +1,193 @@
+{
+  "seed": 2026,
+  "runtime": {
+    "python": "3.10.0",
+    "pandas": "2.3.3",
+    "numpy": "2.2.6",
+    "scikit_learn": "1.7.2",
+    "scipy": "1.15.3"
+  },
+  "dataset": "synthetic; labels are simulated, not human ground truth",
+  "train_rows": 324,
+  "validation_rows": 108,
+  "test_rows": 144,
+  "train_occupation_groups": [
+    "backend_developer",
+    "business_analyst",
+    "cybersecurity_analyst",
+    "data_analyst",
+    "data_scientist",
+    "frontend_developer",
+    "hr_specialist",
+    "qa_engineer",
+    "software_engineer"
+  ],
+  "validation_occupation_groups": [
+    "cloud_engineer",
+    "data_engineer",
+    "devops_engineer"
+  ],
+  "test_occupation_groups": [
+    "database_administrator",
+    "machine_learning_engineer",
+    "product_manager",
+    "ux_designer"
+  ],
+  "groups_overlap": false,
+  "selected_model": "Linear SVM",
+  "class_order": [
+    "Unsuitable",
+    "Partially Suitable",
+    "Suitable"
+  ],
+  "confusion_matrix_rows_actual_columns_predicted": [
+    [
+      36,
+      11,
+      1
+    ],
+    [
+      13,
+      33,
+      2
+    ],
+    [
+      0,
+      0,
+      48
+    ]
+  ],
+  "train_metrics": [
+    {
+      "model": "Majority baseline",
+      "accuracy": 0.3333333333333333,
+      "balanced_accuracy": 0.3333333333333333,
+      "macro_precision": 0.1111111111111111,
+      "macro_recall": 0.3333333333333333,
+      "macro_f1": 0.16666666666666666
+    },
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.8981481481481481,
+      "balanced_accuracy": 0.8981481481481483,
+      "macro_precision": 0.8986453589941862,
+      "macro_recall": 0.8981481481481483,
+      "macro_f1": 0.8980935429220905
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.9753086419753086,
+      "balanced_accuracy": 0.9753086419753086,
+      "macro_precision": 0.9757326007326007,
+      "macro_recall": 0.9753086419753086,
+      "macro_f1": 0.9753001715265865
+    },
+    {
+      "model": "Linear SVM",
+      "accuracy": 0.8827160493827161,
+      "balanced_accuracy": 0.882716049382716,
+      "macro_precision": 0.8845843422114609,
+      "macro_recall": 0.882716049382716,
+      "macro_f1": 0.8824641292207235
+    }
+  ],
+  "validation_metrics": [
+    {
+      "model": "Majority baseline",
+      "accuracy": 0.3333333333333333,
+      "balanced_accuracy": 0.3333333333333333,
+      "macro_precision": 0.1111111111111111,
+      "macro_recall": 0.3333333333333333,
+      "macro_f1": 0.16666666666666666
+    },
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.8703703703703703,
+      "balanced_accuracy": 0.8703703703703703,
+      "macro_precision": 0.8737816764132553,
+      "macro_recall": 0.8703703703703703,
+      "macro_f1": 0.8716073216073217
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.7592592592592593,
+      "balanced_accuracy": 0.7592592592592592,
+      "macro_precision": 0.7789219425375032,
+      "macro_recall": 0.7592592592592592,
+      "macro_f1": 0.7561708049512927
+    },
+    {
+      "model": "Linear SVM",
+      "accuracy": 0.8796296296296297,
+      "balanced_accuracy": 0.8796296296296297,
+      "macro_precision": 0.8811188811188811,
+      "macro_recall": 0.8796296296296297,
+      "macro_f1": 0.8794202898550725
+    }
+  ],
+  "metrics": [
+    {
+      "model": "Majority baseline",
+      "accuracy": 0.3333333333333333,
+      "balanced_accuracy": 0.3333333333333333,
+      "macro_precision": 0.1111111111111111,
+      "macro_recall": 0.3333333333333333,
+      "macro_f1": 0.16666666666666666
+    },
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.8263888888888888,
+      "balanced_accuracy": 0.8263888888888888,
+      "macro_precision": 0.8299028016009148,
+      "macro_recall": 0.8263888888888888,
+      "macro_f1": 0.8270264555059624
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.7777777777777778,
+      "balanced_accuracy": 0.7777777777777778,
+      "macro_precision": 0.7815420985633752,
+      "macro_recall": 0.7777777777777778,
+      "macro_f1": 0.7790152801358233
+    },
+    {
+      "model": "Linear SVM",
+      "accuracy": 0.8125,
+      "balanced_accuracy": 0.8125,
+      "macro_precision": 0.808623449379752,
+      "macro_recall": 0.8125,
+      "macro_f1": 0.8097854384273031
+    }
+  ],
+  "heldout_group_metrics": [
+    {
+      "occupation_group": "database_administrator",
+      "job_title": "Database Administrator",
+      "n": 36,
+      "accuracy": 0.8333333333333334,
+      "macro_f1": 0.8333333333333334
+    },
+    {
+      "occupation_group": "machine_learning_engineer",
+      "job_title": "Machine Learning Engineer",
+      "n": 36,
+      "accuracy": 0.75,
+      "macro_f1": 0.7304699657640835
+    },
+    {
+      "occupation_group": "product_manager",
+      "job_title": "Product Manager",
+      "n": 36,
+      "accuracy": 0.8333333333333334,
+      "macro_f1": 0.8285714285714286
+    },
+    {
+      "occupation_group": "ux_designer",
+      "job_title": "UX Designer",
+      "n": 36,
+      "accuracy": 0.8333333333333334,
+      "macro_f1": 0.8285714285714286
+    }
+  ],
+  "note": "Model selection used grouped validation macro-F1. Test metrics are reported once for held-out occupation groups. All data and labels are synthetic."
+}
